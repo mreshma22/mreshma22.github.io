@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reshma M | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    html {
+  	scroll-behavior: smooth;
+    }
+
+
+    body {
+      color: #fff;
+      background: url("background.png") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    /* overlay for readability */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.75);
+      z-index: -1;
+    }
+
+    /* ---------- NAVBAR ---------- */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 60px;
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav h2 {
+      color: #4da3ff;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 400;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #4da3ff;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .profile-img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 4px solid #4da3ff;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #4da3ff;
+    }
+
+    .hero p {
+      margin: 12px 0 25px;
+      color: #cbd5f5;
+    }
+
+    .btns a {
+      text-decoration: none;
+      margin: 10px;
+      padding: 10px 22px;
+      border-radius: 8px;
+      background: rgba(11, 29, 58, 0.8);
+      color: #fff;
+      border: 1px solid #4da3ff;
+      transition: 0.3s;
+    }
+
+    .btns a:hover {
+      background: #4da3ff;
+      color: #000;
+    }
+
+    /* ---------- SECTION ---------- */
+    section {
+      padding: 60px 80px;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: 600;
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .skill {
+      padding: 10px 18px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 10px;
+    }
+
+    /* ---------- PROJECTS ---------- */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 50px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .card .content {
+      padding: 16px;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact {
+      text-align: center;
+      line-height: 2.2;
+    }
+
+    .contact a {
+      color: #cbd5f5;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 900px) {
+      .projects {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        padding: 15px 25px;
+      }
+      section {
+        padding: 50px 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>Reshma M</h2>
+    <ul>
+      <li><a href="#About Me">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero" id="home">
+    <img src="profile.jpg" alt="Profile" class="profile-img">
+    <h1>Hi, I’m <span>Reshma M</span></h1>
+    <p>Final-year Computer Science student skilled in Java, Python, Web Development & AI.</p>
+    <div class="btns">
+      <a href="https://github.com/mreshma22" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/reshma-m-14035a280" target="_blank">LinkedIn</a>
+      <a href="https://drive.google.com/file/d/1SpPzgmLCF8tpHeD4IkJbvvG270m0wCDa/view" target="_blank">Download Resume</a>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="skill">Java</div>
+      <div class="skill">Python</div>
+      <div class="skill">C</div>
+      <div class="skill">React.js</div>
+      <div class="skill">HTML / CSS / JavaScript</div>
+      <div class="skill">MongoDB</div>
+      <div class="skill">MySQL</div>
+      <div class="skill">Git & GitHub</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <div class="card">
+        <img src="travel.png">
+        <div class="content">
+          <h4>Personalized Travel Itinerary</h4>
+          <p>A personalized travel planning system that uses user inputs and map-based APIs to generate optimized itineraries, including routes, points of interest, and activity suggestions, enabling users to plan trips efficiently and intuitively.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="recipe.png">
+        <div class="content">
+          <h4>Food Image to Recipe Converter</h4>
+          <p>A food recognition system that leverages image processing and machine learning to identify dishes from images and generate relevant recipes along with ingredient lists and preparation steps.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="schemes.png">
+        <div class="content">
+          <h4>Public Service Scheme Navigator</h4>
+          <p>A government scheme discovery platform built with React that enables users to search and filter public service programs relevant to their profile needs. The system includes chatbot interaction and provides structured scheme details for better user decision-making.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="hall.png">
+        <div class="content">
+          <h4>Hall Ticket Generator (QR Code)</h4>
+          <p>A QR code–based hall ticket generation system that automates the creation of examination hall tickets by embedding student information, exam schedules, and venue details into scannable QR codes, enabling fast and reliable validation.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p><a href="mailto:mreshma4686@gmail.com">📧 mreshma4686@gmail.com</a></p>
+    <p><a href="tel:+919845984686">📞 +91 98459 84686</a></p>
+  </section>
+
+  <footer>
+    © 2026 Reshma M | Portfolio Website
+  </footer>
+
+</body>
+</html>
